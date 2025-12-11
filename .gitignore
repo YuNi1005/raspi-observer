@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.env
+.env.*
+
+# Virtual environments
+venv/
+.venv/
+
+# Logs
+*.log
+logs/
+
+# Docker
+docker/data/
+docker/*.pid
+*.pid
+*.sock
+
+# Uptime-Kuma specific
+uptime-kuma/data/
+uptime-kuma/.env
+
+# Systemd backup / local overrides
+*.service~
+
+# Test output
+test_output/
+*.tmp
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# VSCode
+.vscode/

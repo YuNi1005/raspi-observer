@@ -1,0 +1,12 @@
+[Unit]
+Description=Custom Health Check API
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/python3 /home/pi/raspi-observer/custom-health-api/health_api.py
+WorkingDirectory=/home/pi/raspi-observer/custom-health-api
+Restart=always
+User=pi
+
+[Install]
+WantedBy=multi-user.target
