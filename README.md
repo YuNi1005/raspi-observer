@@ -390,23 +390,6 @@ docker ps -a
 
 # 11. Documentation（技術資料）
 
-## docs/architecture.md（アーキテクチャ）
-
-`````markdown
-# Architecture (System Overview)
-
-```mermaid
-flowchart LR
-    Client --> Kuma
-    Kuma --> API
-    API --> CPU
-    API --> MEM
-    API --> DISK
-```
-`````
-
----
-
 ## docs/monitoring-flow.md（監視フロー）
 
 ```markdown
