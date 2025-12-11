@@ -37,14 +37,19 @@
 ```mermaid
 flowchart TD
 
-    PI[Raspberry Pi OS] --> Docker[Docker Engine]
-    Docker --> Kuma[Uptime-Kuma<br/>(Docker Container)]
-    PI --> HealthAPI[Custom Health API<br/>(systemd Service)]
+    PI[Raspberry Pi OS]
+    Docker[Docker Engine]
+    Kuma[Uptime Kuma Docker Container]
+    HealthAPI[Custom Health API Service]
+    Client[Web Browser or Client Device]
 
+    PI --> Docker
+    Docker --> Kuma
+    PI --> HealthAPI
+
+    Client -->|Access Dashboard| Kuma
     Kuma -->|HTTP Polling| HealthAPI
-    HealthAPI -->|Status JSON| Kuma
-
-    APIUser[Web Browser / Client] -->|Access Dashboard| Kuma
+    HealthAPI -->|JSON Status| Kuma
 ```
 
 ---
@@ -387,7 +392,7 @@ docker ps -a
 
 ## docs/architecture.md（アーキテクチャ）
 
-```markdown
+`````markdown
 # Architecture (System Overview)
 
 ```mermaid
@@ -398,7 +403,7 @@ flowchart LR
     API --> MEM
     API --> DISK
 ```
-```
+`````
 
 ---
 
